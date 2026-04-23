@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    /* @apply is supported in v4 but syntax might differ slightly or just work. 
+       Actually v4 uses standard CSS syntax more. 
+       But @apply is still there. 
+       However, basic reset is included in @import "tailwindcss".
+       I'll keep it simple for now and rely on default reset. 
+    */
+    @apply antialiased text-gray-900 bg-white;
+  }
+}
